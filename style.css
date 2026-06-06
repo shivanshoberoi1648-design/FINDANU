@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+#heart {
+    font-size: 60px;
+    position: absolute;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#message {
+    display: none;
+    margin-top: 150px;
+    font-size: 35px;
+    color: white;
+    font-weight: bold;
+}
